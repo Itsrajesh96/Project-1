@@ -1,0 +1,25 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple To-Do</title>
+    <style>
+        .completed { text-decoration: line-through; }
+        li { margin: 5px 0; }
+        #addBtn { background-color: green; color: white; padding: 5px 10px; border: none; }
+        #clearBtn { background-color: red; color: white; padding: 5px 10px; border: none; }
+        #taskInput { padding: 5px; width: 200px; }
+    </style>
+</head>
+<body>
+    <h2>To-Do List</h2>
+    <input id="taskInput" placeholder="Add a new task">
+    <button id="addBtn">Add</button>
+    <ul id="taskList"></ul>
+    <button id="clearBtn">Clear ALL Tasks</button>
+    <div id="taskCount">Tasks: 0</div>
+    
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
